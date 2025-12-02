@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BFSB</title>
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <!-- Font Aawesome Cdn -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+    <!-- Lightbox cdn  -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+    <!-- Navbar section -->
+    <header id="full-nav">
+        <div class="header">
+            <div class="container ">
+                <nav class="navbar navbar-expand-lg ">
+                    <a class="navbar-brand" href="index.html">
+                        <!-- LOGO IMAGE -->
+                        <img src="./images/logo2.png" alt="logo">
+                    </a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                        <!-- <span class="navbar-toggler-icon"></span> -->
+                        <i class="fas fa-stream"></i>
+                    </button>
+                    <div class="collapse navbar-collapse " id="navbarNav">
+                        <ul class="navbar-nav mx-auto">
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="about.html">About</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="product.html">Product</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="gallery.html">Gallery</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="contact.html">Contact</a>
+                            </li>
+                        </ul>
+                        <div class="header_right ">
+                            <!-- d-none d-md-block" -->
+                            <div class="text-lg-end">
+                                <span>Call Us!</span>
+                                <span class="phone_no">+91 9975488931</span>
+                            </div>
+                        </div>
+                    </div>
+                </nav>
+            </div>
+        </div>
+    </header>
+    <!-- BANNER SECTION  -->
+    <section class="banner_section">
+        <div class="container">
+            <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="carousel-caption">
+                            <div class="banner-content">
+                                <h1>100% Organic</h1>
+                                <h3>Fresh & Natural Farm Food</h3>
+                                <p>The readable content of a page when lookng at its layout points as opposed</p>
+                                <a href="product.html" class="btn main-btn">All Products</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item ">
+                        <div class="carousel-caption">
+                            <div class="banner-contain">
+                                <h1>100% Organic</h1>
+                                <h3>Fresh & Natural Farm Food</h3>
+                                <p>The readable content of a page when lookng at its layout points as opposed</p>
+                                <a href="product.html" class="btn main-btn">All Products</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- FEATURES SECTION  -->
+    <section class="feature_section">
+        <div class="container">
+            <div class="row">
+                <div class="col-6 col-lg-3 mb-5">
+                    <div class="card features-box">
+                        <div class="text-center">
+                            <div class="features-icon-border">
+                                <div class="features-icon">
+                                    <img src="./images/feature-icon/ui-chat.svg" alt="">
+                                </div>
+                            </div>
+                            <div class="features-text">
+                                <h3>24/07 Support</h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-3 mb-5">
+                    <div class="card features-box">
+                        <div class="text-center">
+                            <div class="features-icon-border">
+                                <div class="features-icon">
+                                    <img src="./images/feature-icon/truck-loaded.svg" alt="">
+                                </div>
+                            </div>
+                            <div class="features-text">
+                                <h3>Free Shipping</h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-3 mb-5">
+                    <div class="card features-box">
+                        <div class="text-center">
+                            <div class="features-icon-border">
+                                <div class="features-icon">
+                                    <img src="./images/feature-icon/wheat.svg" alt="">
+                                </div>
+                            </div>
+                            <div class="features-text">
+                                <h3>Fresh & Healthy</h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-3 mb-5">
+                    <div class="card features-box">
+                        <div class="text-center">
+                            <div class="features-icon-border">
+                                <div class="features-icon">
+                                    <img src="./images/feature-icon/lemon.svg" alt="">
+                                </div>
+                            </div>
+                            <div class="features-text">
+                                <h3>From our Farm</h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- ABOUT SECTION  -->
+    <section class="landing_about_section">
+        <div class="container">
+            <div class="row align-item-center">
+                <div class="col-xl-5 col-lg-6 col-sm-8">
+                    <div class="about-content">
+                        <h2>We are Provinding our service since 1990 with proud.</h2>
+                        <div class="about-details">
+                            <p class="fw-bold">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quas dolorem
+                                sapiente facere porro rem necessitatibus numquam.</p>
+                            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Minus id ratione quos, ad quam
+                                provident sit cum natus, voluptates odio minima pariatur doloribus aperiam repudiandae!
+                            </p>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas perferendis quia
+                                voluptates, nam sunt provident.</p>
+
+                            <a href="about.html" class="btn main-btn"> Read More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- PRODUCT SECTION  -->
+    <section class="landing_product_section">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-12 text-center pb-5">
+                    <h2 class="section-title"> Our Best Seller Product</h2>
+                    <p class="sectio-subtitle">The Passage Experienced a surge in popularity during the 2005s . When
+                        again during the 90s as desktop Publishers</p>
+                </div>
+            </div>
+            <div class="row mx-0">
+                <div class="col-lg-3 col-sm-6 mb-5">
+                    <div class="card product-card">
+                        <img src="./images/products/product-1.jpg" alt="img-fluid">
+                        <div class="d-flex align-items-center justify-content-between">
+                            <h3>Orange</h3>
+                            <span>$70 KG</span>
+                        </div>
+                        <div class="product-detail">
+                            <a href="product.html" class="btn main-btn"> View Products</a>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="col-lg-3 col-sm-6 mb-5">
+                    <div class="card product-card">
+                        <img src="./images/products/product-2.jpg" alt="img-fluid">
+                        <div class="d-flex align-items-center justify-content-between">
+                            <h3>Musk Melon</h3>
+                            <span>$70 KG</span>
+                        </div>
+                        <div class="product-detail">
+                            <a href="product.html" class="btn main-btn"> View Products</a>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="col-lg-3 col-sm-6 mb-5">
+                    <div class="card product-card">
+                        <img src="./images/products/product-3.jpg" alt="img-fluid">
+                        <div class="d-flex align-items-center justify-content-between">
+                            <h3>Apple</h3>
+                            <span>$70 KG</span>
+                        </div>
+                        <div class="product-detail">
+                            <a href="product.html" class="btn main-btn"> View Products</a>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="col-lg-3 col-sm-6 mb-5">
+                    <div class="card product-card">
+                        <img src="./images/products/product-4.jpg" alt="img-fluid">
+                        <div class="d-flex align-items-center justify-content-between">
+                            <h3>Dragon Fruit</h3>
+                            <span>$70 KG</span>
+                        </div>
+                        <div class="product-detail">
+                            <a href="product.html" class="btn main-btn"> View Products</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- TESTIMONIAL SECTION  -->
+    <section class="testimonial_section">
+        <div class="container">
+            <div class="row pd-5">
+                <div class="col-12 text-center">
+                    <h2 class="section-title">Our Happy Customers</h2>
+                    <p class="section-subtitle">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Aliquam
+                        laudantium necessitatibus alias exercitationem error unde .</p>
+                </div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-xl-8 col-md-10">
+                    <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+                        <div class="carousel-indicators">
+                            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0"
+                                class="active" aria-current="true" aria-label="Slide 1"></button>
+                            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+                                aria-label="Slide 2"></button>
+                            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+                                aria-label="Slide 3"></button>
+                        </div>
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <div class="d-sm-flex row">
+                                    <div class="profile-box col-sm-5">
+                                        <img src="./images/testimonial/testimonial-1.png" class="img-fluid">
+                                    </div>
+                                    <div class="card col-sm-7">
+                                        <div class="desc-box">
+                                            <p class="fst-italic">Not only was customer Support
+                                                very fast, but the
+                                                design is very proffessionla. Will definetely looking fir new product in
+                                                the future from this author.
+                                            </p>
+                                            <div class="my-4">
+                                                <h4>Jecob Oramson</h4>
+                                                <p class="m-0 text-white" Happy Customers></p>
+                                            </div>
+                                            <img src="./images/testimonial/qoutes.svg" alt="float-end">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <div class="d-sm-flex row">
+                                    <div class="profile-box col-sm-5">
+                                        <img src="./images/testimonial/testimonial-1.png" class="img-fluid">
+                                    </div>
+                                    <div class="card col-sm-7">
+                                        <div class="desc-box">
+                                            <p class="fst-italic">Not only was customer Support
+                                                very fast, but the
+                                                design is very proffessionla. Will definetely looking fir new product in
+                                                the future from this author.
+                                            </p>
+                                            <div class="my-4">
+                                                <h4>Jecob Oramson</h4>
+                                                <p class="m-0 text-white" Happy Customers></p>
+                                            </div>
+                                            <img src="./images/testimonial/qoutes.svg" class="float-end">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <div class="d-sm-flex row">
+                                    <div class="profile-box col-sm-5">
+                                        <img src="./images/testimonial/testimonial-1.png" class="img-fluid">
+                                    </div>
+                                    <div class="card col-sm-7">
+                                        <div class="desc-box">
+                                            <p class="fst-italic">Not only was customer Support
+                                                very fast, but the
+                                                design is very proffessionla. Will definetely looking fir new product in
+                                                the future from this author.
+                                            </p>
+                                            <div class="my-4">
+                                                <h4>Jecob Oramson</h4>
+                                                <p class="m-0 text-white" Happy Customers></p>
+                                            </div>
+                                            <img src="./images/testimonial/qoutes.svg" class="float-end">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- GALLERY SECTION  -->
+    <section class="gallery_section">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center pb-5">
+                    <h2 class="section-title">Our Gallery</h2>
+                    <p class="section-subtitle">Lorem ipsum dolor sit amet consectetur adipisicing elit. Laudantium,
+                        error mollitia. Magnam soluta reprehenderit ducimus.</p>
+                </div>
+                <div class="col-sm-6 col-lg-4 mb-4">
+                    <a href="images/gallery/g-1.jpg" data-lightbox="image" data-title="Fruits">
+                        <img src="images/gallery/g-1.jpg" class="img-fluid rounded-3">
+                    </a>
+                </div>
+                <div class="col-sm-6 col-lg-4 mb-4">
+                    <a href="images/gallery/g-2.jpg" data-lightbox="image" data-title="Vegetables">
+                        <img src="images/gallery/g-2.jpg" class="img-fluid rounded-3">
+                    </a>
+                </div>
+                <div class="col-sm-6 col-lg-4 mb-4">
+                    <a href="images/gallery/g-3.jpg" data-lightbox="image" data-title="Juice">
+                        <img src="images/gallery/g-3.jpg" class="img-fluid rounded-3">
+                    </a>
+                </div>
+                <div class="col-sm-6 col-lg-4 mb-4">
+                    <a href="images/gallery/g-4.jpg" data-lightbox="image" data-title="Lemom Juice">
+                        <img src="images/gallery/g-4.jpg" class="img-fluid rounded-3">
+                    </a>
+                </div>
+                <div class="col-sm-6 col-lg-4 mb-4">
+                    <a href="images/gallery/g-5.jpg" data-lightbox="image" data-title="Vegetables">
+                        <img src="images/gallery/g-5.jpg" class="img-fluid rounded-3">
+                    </a>
+                </div>
+                <div class="col-sm-6 col-lg-4 mb-4">
+                    <a href="images/gallery/g-6.jpg" data-lightbox="image" data-title="Lemon">
+                        <img src="images/gallery/g-6.jpg" class="img-fluid rounded-3">
+                    </a>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- FOOTER SECTION  -->
+     <section class="footer_section mt-3 mb-md-0 ">
+        <div class="container px-5 px-lg-0">
+            <div class="row">
+                <div class="col-lg-3 col-sm-6 mb-lg-0">
+                    <h5>Nimboo</h5>
+                    <p class=" mb-4 ps-0 company_detail">Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni, voluptate!</p>
+                    <div class="contact-info">
+                        <ul class="list-unstyled">
+                            <li><a href="#"><i class="fa fa-home me-3"></i>Trimurti Nagar, Nagpur, India</a></li>
+                            <li><a href="#"><i class="fa fa-phone me-3"></i>91+ 9975488931</a></li>
+                            <li><a href="#"><i class="fa fa-envelope me-3"></i>ashishpimpalshende211@gmail.com</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-sm-6 mb-5 mb-lg-0">
+                    <h5>Customer Support</h5>
+                    <ul class="link-widget p-0">
+                        <li><a href="#">About Us </a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms & Condition</a></li>
+                        <li><a href="#">Product returns</a></li>
+                        <li><a href="#">Wholesale Policy</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-sm-6 mb-5 mb-lg-0">
+                    <h5>Quick Links</h5>
+                    <ul class="link-widget p-0">
+                        <li><a href="#">Product </a></li>
+                        <li><a href="#">Terms & Condition</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Accessories</a></li>
+                        <li><a href="#">term of Use</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-sm-6 mb-5 mb-lg-0">
+                    <h5>Newsletter</h5>
+                    <div class="form-group mb-4">
+                        <input type="email" class="form-control bg-transparent" placeholder="Enter your email here">
+                        <button type="submit" class="btn main btn">Subscriber</button>
+                    </div>
+                    <h5>Stay Connected</h5>
+                    <ul class="social-network d-flex align-item-center p-0">
+                        <li><a href="#"><i class="fab fa-facebook"></i></a></li>
+                        <li><a href="#"><i class="fab fa-github"></i></a></li>
+                        <li><a href="#"><i class="fab fa-linkedin"></i></a></li>
+                        <li><a href="#"><i class="fab fa-instagram"></i></a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="container-fluid copyright-section">
+            <p>Copyright <a href="#">©BABA_FARID_SABJI_BHANDAR</a>All Rights Reserved</p>
+        </div>
+     </section>
+
+
+    <!-- Lightbox script  -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/js/lightbox-plus-jquery.min.js"></script>
+    <!-- Font icon -->
+    <script src="https://kit.fontawesome.com/c892dbe79c.js" crossorigin="anonymous"></script>
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+        integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"
+        integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y"
+        crossorigin="anonymous"></script>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
